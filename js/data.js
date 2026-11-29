@@ -69,7 +69,7 @@ window.KULUPLER = [
     toplanti: T("Perşembe", "19:30", "Workinton", "", { dil: "Türkçe" }) },
   { id: "ankara-kavaklidere", instagram: "kavaklidererotaract", ad: "Ankara Kavaklıdere Rotaract Kulübü", il: "Ankara", ilce: "Çankaya", grup: "1", baskan: "Esra Solhan", baskanFoto: "assets/foto/esra-solhan.jpg", eposta: "solhanesra2@gmail.com",
     toplanti: T("Cuma", "19:30", "Midi Otel", "Ayın 1. ve 3. Cuması") },
-  { id: "ankara", instagram: "anitteperotaract", ad: "Ankara Rotaract Kulübü", il: "Ankara", ilce: "", grup: "1", baskan: "Zeynep Sude Zarif", baskanFoto: "assets/foto/zeynep-sude-zarif.jpg", eposta: "zeynepszarif@gmail.com",
+  { id: "ankara", instagram: "ankararotaractclub", ad: "Ankara Rotaract Kulübü", il: "Ankara", ilce: "", grup: "1", baskan: "Zeynep Sude Zarif", baskanFoto: "assets/foto/zeynep-sude-zarif.jpg", eposta: "zeynepszarif@gmail.com",
     toplanti: T("Perşembe", "19:30", "Suit Ofis", "Ayın 2. ve 4. Perşembesi", { dil: "Türkçe" }) },
   { id: "cankaya", instagram: "cankayarac", ad: "Çankaya Rotaract Kulübü", il: "Ankara", ilce: "Çankaya", grup: "1", baskan: "Fatih Acemoğlu", baskanFoto: "assets/foto/fatih-acemoglu.jpg", eposta: "fatihacemoglu1@gmail.com",
     toplanti: T("Perşembe", "19:30", "Workinton Next Level", "", { dil: "Türkçe", adres: "Kızılırmak Mah., 06510 Çankaya/Ankara" }) },
