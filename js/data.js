@@ -107,7 +107,7 @@ window.KULUPLER = [
     toplanti: T("Pazar", "16:30", "Workinton Next Level", "Ayın 1. ve 3. Pazarı", { dil: "Türkçe" }) },
 
   /* ---- 4. GRUP ---- */
-  { id: "mersin-kizkalesi", instagram: "kizkalesirotaract", ad: "Mersin Kızkalesi Rotaract Kulübü", il: "Mersin", ilce: "Erdemli", grup: "4", baskan: "Hazal Pırıl Demirkol", baskanFoto: "assets/foto/hazal-piril-demirkol.jpg", eposta: "hazlp7@gmail.com",
+  { id: "mersin-kizkalesi", instagram: "kizkalesirotaractkulubu", ad: "Mersin Kızkalesi Rotaract Kulübü", il: "Mersin", ilce: "Erdemli", grup: "4", baskan: "Hazal Pırıl Demirkol", baskanFoto: "assets/foto/hazal-piril-demirkol.jpg", eposta: "hazlp7@gmail.com",
     toplanti: T("Çarşamba", "19:30", "Rotary Evi", "Ayın 1. ve 3. Çarşambası", { dil: "Türkçe" }) },
   { id: "mersin", instagram: "mersinrotaractkulubu", ad: "Mersin Rotaract Kulübü", il: "Mersin", ilce: "", grup: "4", baskan: "Simay Ünlü", baskanFoto: "assets/foto/simay-unlu.jpg", eposta: "av.simaykurtoglu@gmail.com",
     toplanti: T("Perşembe", "19:30", "Radisson Hotel Mersin", "", { dil: "Türkçe", adres: "Eğriçam, Hüseyin Okan Merzeci Bulvarı, 33120 Yenişehir/Mersin" }) },
@@ -151,7 +151,7 @@ window.KULUPLER = [
   /* ---- 9. GRUP ---- */
   { id: "gaziantep-alleben", instagram: "allebenrotaract", ad: "Gaziantep Alleben Rotaract Kulübü", il: "Gaziantep", ilce: "", grup: "9", baskan: "İlayda Kıroğlu", baskanFoto: "assets/foto/ilayda-kiroglu.jpg", eposta: "ilayda.krogluu@gmail.com",
     toplanti: T("Salı", "19:00", "Teymur Continental Hotel") },
-  { id: "gaziantep-ipekyolu", instagram: "ipekyolurotaract", ad: "Gaziantep İpekyolu Rotaract Kulübü", il: "Gaziantep", ilce: "", grup: "9", baskan: "Yonca Fıstık", baskanFoto: "assets/foto/yonca-fistik.jpg", eposta: "yoncafistik99@gmail.com",
+  { id: "gaziantep-ipekyolu", instagram: "gaziantepipekyolurotaract", ad: "Gaziantep İpekyolu Rotaract Kulübü", il: "Gaziantep", ilce: "", grup: "9", baskan: "Yonca Fıstık", baskanFoto: "assets/foto/yonca-fistik.jpg", eposta: "yoncafistik99@gmail.com",
     toplanti: T("Perşembe", "20:00", "Teymur Continental Hotel") },
   { id: "gaziantep-kavaklik", instagram: "gaziantepkavaklikrac", ad: "Gaziantep Kavaklık Rotaract Kulübü", il: "Gaziantep", ilce: "", grup: "9", baskan: "M. Ali Boztoprak", baskanFoto: "assets/foto/m-ali-boztoprak.jpg", eposta: "mboztoprak27@icloud.com",
     toplanti: T("Salı", "19:30", "Teymur Continental Hotel", "Ayın 1. ve 3. haftası") },
@@ -167,7 +167,7 @@ window.KULUPLER = [
     toplanti: T("Salı", "19:30", "", "", { dil: "Türkçe" }) },
   { id: "adana-guney", instagram: "guneyrotaract", ad: "Adana Güney Rotaract Kulübü", il: "Adana", ilce: "", grup: "10", baskan: "Ayşe Büşra Şimşek", baskanFoto: "assets/foto/ayse-busra-simsek.jpg", eposta: "aysebusrasimsek@gmail.com",
     toplanti: T("Çarşamba", "19:30", "DoubleTree by Hilton", "Ayın 2. ve 4. Çarşambası", { dil: "Türkçe" }) },
-  { id: "adana-seyhan", instagram: "adanaseyhanrac", ad: "Adana Seyhan Rotaract Kulübü", il: "Adana", ilce: "Seyhan", grup: "10", baskan: "Zeynep Afşar", baskanFoto: "assets/foto/zeynep-afsar.jpg", eposta: "zeynepafsar01@hotmail.com",
+  { id: "adana-seyhan", instagram: "adanaseyhanrotaract", ad: "Adana Seyhan Rotaract Kulübü", il: "Adana", ilce: "Seyhan", grup: "10", baskan: "Zeynep Afşar", baskanFoto: "assets/foto/zeynep-afsar.jpg", eposta: "zeynepafsar01@hotmail.com",
     toplanti: T("Perşembe", "19:30", "Adana Divan Otel", "Ayın 2. ve 4. Perşembesi") },
   { id: "antakya", instagram: "antakyarotaract", ad: "Antakya Rotaract Kulübü", il: "Hatay", ilce: "Antakya", grup: "10", baskan: "Hakan Ayabaktı", baskanFoto: "assets/foto/hakan-ayabakti.jpg", eposta: "hakanayabakti@hotmail.com",
     toplanti: T("Perşembe", "19:00", "Antakya Şehir Kulübü") },
