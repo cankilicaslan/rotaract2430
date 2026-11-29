@@ -1186,3 +1186,17 @@ html { scroll-padding-top: calc(var(--header-h) + var(--org-h) + 8px); }
   .tr-map .baku-ek .baku-ulke { display: none; }
   .tr-map .baku-yol { stroke-width: 3; }
 }
+
+/* Kulüp kartı: Instagram bağlantısı (kart bir buton olduğu için kartın üstüne, sağ alta) */
+.club-cell { position: relative; display: grid; }
+.club-cell > .club-card { height: 100%; }
+.club-ig {
+  position: absolute; right: 12px; bottom: 12px; width: 40px; height: 40px; display: grid; place-items: center;
+  border-radius: 12px; color: var(--cranberry); background: var(--cranberry-50); border: 1px solid transparent;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.club-ig svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+.club-ig:hover { background: var(--cranberry); color: #fff; }
+.club-ig:focus-visible { outline: 3px solid var(--cranberry); outline-offset: 2px; }
+#modalBody .btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; vertical-align: -3px; margin-right: 6px; }
+@media (max-width: 760px) { .club-ig { right: 10px; bottom: 10px; width: 38px; height: 38px; } }

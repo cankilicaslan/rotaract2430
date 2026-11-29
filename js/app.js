@@ -397,7 +397,9 @@
   });
 
   const meetLine = (t) => (t?.gun ? `${dayName(t.gun)} ${t.saat}` : L("Toplantı günü: bilgi bekleniyor", "Meeting day: not provided yet"));
-  const clubCard = (k) => `
+  const igUrl = (h) => (h ? `https://www.instagram.com/${h.replace(/^@/, "")}/` : "");
+  const IG_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+  const clubCard = (k) => `<div class="club-cell">
     <button class="club-card" data-club="${esc(k.id)}" aria-label="${esc(clubName(k.ad))}, ${esc(ilText(k.il))}: ${L("ayrıntıları aç", "open details")}">
       <span class="club-top">
         ${k.baskanFoto
@@ -411,7 +413,7 @@
         <span><span class="k">${L("Yer", "Venue")}</span><span class="v">${esc(k.toplanti?.yer || L("Kulüple iletişime geçin", "Contact the club"))}</span></span>
       </span>
       <span class="club-group">${esc(grupText(k.grup))}</span>
-    </button>`;
+    </button>${k.instagram ? `<a class="club-ig" href="${esc(igUrl(k.instagram))}" target="_blank" rel="noopener" aria-label="${esc(shortName(k.ad))} Instagram: @${esc(k.instagram)}" title="@${esc(k.instagram)}">${IG_IKON}</a>` : ""}</div>`;
 
   function renderClubs() {
     const q = norm(search.value.trim()), il = ilSelect.value, grup = grupSelect.value, gun = gunSelect.value;
@@ -469,7 +471,7 @@
     const t = k.toplanti || {};
     const mapsQuery = t.yer ? `${t.yer} ${t.adres || ""} ${k.ilce || ""} ${k.il}` : "";
     const maps = mapsQuery ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapsQuery)}` : "";
-    const ig = k.instagram ? `https://www.instagram.com/${k.instagram.replace(/^@/, "")}/` : "";
+    const ig = igUrl(k.instagram);
     const subject = encodeURIComponent(L(`${k.ad} hakkında bilgi`, `About ${clubName(k.ad)}`));
     const sorumlu = grupSorumlu[k.grup];
     $("#modalBody").innerHTML = `
@@ -490,7 +492,7 @@
         </div>
         <div class="m-actions">
           <a class="btn btn-primary btn-sm" href="mailto:${esc(k.eposta || SITE.iletisim.eposta)}?subject=${subject}">${k.eposta ? L("Başkana e-posta gönder", "Email the president") : L("Bölgeye e-posta gönder", "Email the district")}</a>
-          ${ig ? `<a class="btn btn-outline btn-sm" href="${esc(ig)}" target="_blank" rel="noopener">Instagram</a>` : ""}
+          ${ig ? `<a class="btn btn-outline btn-sm" href="${esc(ig)}" target="_blank" rel="noopener">${IG_IKON}@${esc(k.instagram)}</a>` : ""}
           ${maps ? `<a class="btn btn-outline btn-sm" href="${esc(maps)}" target="_blank" rel="noopener">${L("Haritada aç", "Open in Maps")}</a>` : ""}
         </div>
         <p class="m-note">${L("Toplantı bilgileri My Rotary kayıtlarından alınmıştır. Ziyaret etmeden önce kulüple iletişime geçmenizi öneririz.", "Meeting details come from My Rotary records. Please contact the club before visiting.")}</p>
