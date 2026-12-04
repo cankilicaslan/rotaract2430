@@ -1,9 +1,17 @@
 {
-  "guncelleme": "2026-12-01T05:18:35.363Z",
+  "guncelleme": "2026-12-04T17:32:13.109Z",
   "etkinlikler": [
     {
       "id": "2v8o52cdi42a77mcj3l2igeghk@google.com",
       "baslik": "Adana Koza Rotary Kulübü-RYLA",
+      "baslangic": "2026-12-03",
+      "bitis": "2026-12-03",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
+      "id": "00ihpnvqkhh889s3joae0vo5v0@google.com",
+      "baslik": "ERZURUM RAC Kuruluş toplantısı",
       "baslangic": "2026-12-03",
       "bitis": "2026-12-03",
       "tumGun": true,
@@ -82,6 +90,14 @@
       "yer": ""
     },
     {
+      "id": "0snt103mr8i0r795ajnsh6oicv@google.com",
+      "baslik": "ROTARY YARIYIL - TRABZON",
+      "baslangic": "2027-01-08",
+      "bitis": "2027-01-10",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
       "id": "3eos3lsm48t4hsoqak8c2h250m@google.com",
       "baslik": "Başkanlar Yarıyıl Değerlendirme ve Asbaşkanlar Toplantısı-Yeni Üye Oryantasyon Programı",
       "baslangic": "2027-01-16",
@@ -98,10 +114,26 @@
       "yer": ""
     },
     {
+      "id": "4l487p0mc14rsklsok3u2rqq1d@google.com",
+      "baslik": "INTERACT YARIYILI -GAZİANTEP",
+      "baslangic": "2027-01-23",
+      "bitis": "2027-01-24",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
       "id": "74jqs3tksm5v0fh8ud67vj3vuh@google.com",
       "baslik": "Anıttepe Rotaract Kulübü-Geleneksel Bordo Gecesi",
       "baslangic": "2027-01-30",
       "bitis": "2027-01-30",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
+      "id": "0s3c8urc6v6c0bufldheoi3khu@google.com",
+      "baslik": "...",
+      "baslangic": "2027-02-13",
+      "bitis": "2027-02-13",
       "tumGun": true,
       "yer": ""
     },
@@ -132,8 +164,8 @@
     {
       "id": "5jvreubppgo3d4f93t1r5s56c9@google.com",
       "baslik": "Rotaract Haftası",
-      "baslangic": "2027-03-13",
-      "bitis": "2027-03-13",
+      "baslangic": "2027-03-08",
+      "bitis": "2027-03-14",
       "tumGun": true,
       "yer": ""
     },
@@ -141,7 +173,7 @@
       "id": "0f5s5akvj38mtf8og6jrfmqthd@google.com",
       "baslik": "Rotary Bölge 2430 Asamble",
       "baslangic": "2027-03-26",
-      "bitis": "2027-03-26",
+      "bitis": "2027-03-28",
       "tumGun": true,
       "yer": ""
     },
