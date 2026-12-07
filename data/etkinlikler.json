@@ -1,14 +1,6 @@
 {
-  "guncelleme": "2026-12-05T02:43:07.690Z",
+  "guncelleme": "2026-12-07T12:21:21.731Z",
   "etkinlikler": [
-    {
-      "id": "4junqn3oe351528d6qhvni82gb@google.com",
-      "baslik": "10.Grup Kulüpleri BRT Ziyareti",
-      "baslangic": "2026-12-05",
-      "bitis": "2026-12-05",
-      "tumGun": true,
-      "yer": ""
-    },
     {
       "id": "2hlbh7de7r208rsjabq8kahond@google.com",
       "baslik": "9.Grup Kulüpleri BRT Ziyareti",
@@ -58,6 +50,14 @@
       "yer": ""
     },
     {
+      "id": "7bb37bbm5vhbhtpcus379iahi8@google.com",
+      "baslik": "Ankara Tandoğan Rotaract Kulübü-TandoMama",
+      "baslangic": "2026-12-19",
+      "bitis": "2026-12-20",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
       "id": "6u5huc1idqa34mueo74g3k99sa@google.com",
       "baslik": "Ankara Anıttepe Rotaract Kulübü-30.Yıl Kutlaması",
       "baslangic": "2026-12-25",
@@ -82,17 +82,9 @@
       "yer": ""
     },
     {
-      "id": "3eos3lsm48t4hsoqak8c2h250m@google.com",
+      "id": "5fbbk7dvo8l8n661mh49t2an6h@google.com",
       "baslik": "Başkanlar Yarıyıl Değerlendirme ve Asbaşkanlar Toplantısı-Yeni Üye Oryantasyon Programı",
       "baslangic": "2027-01-16",
-      "bitis": "2027-01-16",
-      "tumGun": true,
-      "yer": ""
-    },
-    {
-      "id": "1q5uftgllp3ak5jgvfkalpuo6b@google.com",
-      "baslik": "Başkanlar Yarıyıl Değerlendirme ve Asbaşkanlar Toplantısı-Yeni Üye Oryantasyon Programı",
-      "baslangic": "2027-01-17",
       "bitis": "2027-01-17",
       "tumGun": true,
       "yer": ""
@@ -122,25 +114,9 @@
       "yer": ""
     },
     {
-      "id": "74lmmgf3mu9v0cdni40t3le7ef@google.com",
+      "id": "2kmghlibg5rs408rgbn7nrgkbf@google.com",
       "baslik": "39.Rotaract Asamblesi-Asamble Infinity",
       "baslangic": "2027-03-05",
-      "bitis": "2027-03-05",
-      "tumGun": true,
-      "yer": ""
-    },
-    {
-      "id": "60pjjfvgt3qb0jbtmrdppio34s@google.com",
-      "baslik": "39.Rotaract Asamblesi-Asamble Infinity",
-      "baslangic": "2027-03-06",
-      "bitis": "2027-03-06",
-      "tumGun": true,
-      "yer": ""
-    },
-    {
-      "id": "07ihn5todldvv0t65o7ofrr1pb@google.com",
-      "baslik": "39.Rotaract Asamblesi-Asamble Infinity",
-      "baslangic": "2027-03-07",
       "bitis": "2027-03-07",
       "tumGun": true,
       "yer": ""
@@ -162,25 +138,9 @@
       "yer": ""
     },
     {
-      "id": "7bgeeuccdjc14mk6mlplv8gkaa@google.com",
+      "id": "4g0r8fd0jmm04bhjtmr29flv6k@google.com",
       "baslik": "38.Rotaract Konferansı",
       "baslangic": "2027-05-21",
-      "bitis": "2027-05-21",
-      "tumGun": true,
-      "yer": ""
-    },
-    {
-      "id": "4g52bk9064escg6t91ld5c0pfk@google.com",
-      "baslik": "38.Rotaract Konferansı",
-      "baslangic": "2027-05-22",
-      "bitis": "2027-05-22",
-      "tumGun": true,
-      "yer": ""
-    },
-    {
-      "id": "5kjrne2fpk7p7ms6nqpvnm22ho@google.com",
-      "baslik": "38.Rotaract Konferansı",
-      "baslangic": "2027-05-23",
       "bitis": "2027-05-23",
       "tumGun": true,
       "yer": ""
