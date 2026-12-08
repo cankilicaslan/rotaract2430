@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261129a">
+  <link rel="stylesheet" href="../css/style.css?v=20261208a">
 </head>
 <body>
 
@@ -307,33 +307,62 @@
     <div class="container cta-grid">
       <div class="cta-metin">
         <h2>Join us.</h2>
-        <p>Write to the district team to join a club, start a new club in your city or volunteer for district projects. Your message goes straight to the district email address.</p>
+        <p>Fill in the form and we will connect you with a Rotaract club in your city. The first step is to attend one of the club's meetings as a guest.</p>
+        <ol class="katil-adim">
+          <li><strong>We receive your application</strong><span>The district team reads your application and replies as soon as possible.</span></li>
+          <li><strong>We find the right club for you</strong><span>Based on your city and interests we refer you to the club that suits you best and email you its meeting details.</span></li>
+          <li><strong>You are welcomed at the meeting</strong><span>Club members greet you at the door. Attending as a guest does not commit you to membership.</span></li>
+        </ol>
         <div class="cta-actions">
           <a href="kulupler.html" class="btn btn-light">Find a club</a>
           <a href="#" class="btn btn-ghost-light" id="ctaMail">Write by email</a>
         </div>
       </div>
-      <form class="iletisim" id="iletisimForm" novalidate>
-        <h3>Write to the district</h3>
-        <div class="if-satir">
-          <label class="if-alan"><span>Full name</span><input name="ad" autocomplete="name" autocapitalize="words" enterkeyhint="next" required maxlength="80"></label>
-          <label class="if-alan"><span>Email</span><input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next" required maxlength="120"></label>
+      <form class="iletisim" id="iletisimForm" novalidate data-tur="basvuru">
+        <div class="if-sekmeler" role="tablist">
+          <button type="button" role="tab" class="if-sekme" data-tur="basvuru" aria-selected="true">Apply to a club</button>
+          <button type="button" role="tab" class="if-sekme" data-tur="mesaj" aria-selected="false">Write to the district</button>
         </div>
+        <p class="if-not">* marks required fields.</p>
         <div class="if-satir">
-          <label class="if-alan"><span>Topic</span>
-            <select name="konu" required>
-              <option value="Join a club">Join a club</option>
-              <option value="Start a new club">Start a new club</option>
-              <option value="Volunteering / project">Volunteering / project</option>
-              <option value="Partnership / sponsorship">Partnership / sponsorship</option>
-              <option value="Other">Other</option>
-            </select></label>
-          <label class="if-alan"><span>City / club <em>(optional)</em></span><input name="sehir" autocomplete="address-level2" autocapitalize="words" enterkeyhint="next" maxlength="80"></label>
+          <label class="if-alan"><span>Full name <b aria-hidden="true">*</b></span><input name="ad" autocomplete="name" autocapitalize="words" enterkeyhint="next" required maxlength="80"></label>
+          <label class="if-alan"><span>Email <b aria-hidden="true">*</b></span><input name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next" required maxlength="120"></label>
         </div>
-        <label class="if-alan"><span>Message</span><textarea name="mesaj" rows="4" required maxlength="3000"></textarea></label>
+        <fieldset class="if-panel" data-panel="basvuru">
+          <div class="if-satir">
+            <label class="if-alan"><span>Phone <b aria-hidden="true">*</b></span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" enterkeyhint="next" required minlength="10" maxlength="20" pattern="[0-9+ ()\-]{10,20}"></label>
+            <label class="if-alan"><span>Date of birth <b aria-hidden="true">*</b></span><input name="dogum" type="date" autocomplete="bday" required min="1946-01-01"></label>
+          </div>
+          <div class="if-satir">
+            <label class="if-alan"><span>Currently</span><select name="durum"><option value="Üniversite öğrencisiyim">I am a university student</option><option value="Çalışıyorum">I am working</option><option value="Mezun oldum, iş arıyorum">I graduated and am looking for a job</option><option value="Diğer">Other</option></select></label>
+            <label class="if-alan"><span>School or profession <em>(optional)</em></span><input name="okul" autocapitalize="words" placeholder="For example METU Architecture, software developer" maxlength="120"></label>
+          </div>
+          <div class="if-satir">
+            <label class="if-alan"><span>City you live in <b aria-hidden="true">*</b></span><select name="il" id="ifIl" required data-diger="Another city"><option value="">Choose a city</option></select></label>
+            <label class="if-alan"><span>How did you hear about us?</span><select name="kaynak"><option value="">Choose</option><option value="Instagram">Instagram</option><option value="Bir arkadaşım">A friend</option><option value="Üniversite">University</option><option value="Rotary kulübü">A Rotary club</option><option value="Diğer">Other</option></select></label>
+          </div>
+          <fieldset class="if-ilgi">
+            <legend>What interests you most <em>(choose as many as you like)</em></legend>
+            <div class="if-cipler">
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Topluma faydalı projeler"><span>Community service projects</span></label>
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Liderlik ve kişisel gelişim"><span>Leadership and personal growth</span></label>
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Kariyer ve network"><span>Career and networking</span></label>
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Yeni arkadaşlar, sosyal etkinlikler"><span>New friends, social events</span></label>
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Uluslararası bağlantılar"><span>International connections</span></label>
+              <label class="if-cip"><input type="checkbox" name="ilgi" value="Hobi ve kültür-sanat"><span>Hobbies, arts and culture</span></label>
+            </div>
+          </fieldset>
+        </fieldset>
+        <fieldset class="if-panel" data-panel="mesaj" hidden disabled>
+          <div class="if-satir">
+            <label class="if-alan"><span>Subject</span><select name="konu" required><option value="Yeni kulüp kurmak">Start a new club</option><option value="Gönüllülük / proje">Volunteering / project</option><option value="İş birliği / sponsorluk">Partnership / sponsorship</option><option value="Diğer">Other</option></select></label>
+            <label class="if-alan"><span>City / club <em>(optional)</em></span><input name="sehir" autocomplete="address-level2" autocapitalize="words" enterkeyhint="next" maxlength="80"></label>
+          </div>
+          <label class="if-alan"><span>Message <b aria-hidden="true">*</b></span><textarea name="mesaj" rows="4" required maxlength="3000"></textarea></label>
+        </fieldset>
         <input type="text" name="_honey" class="if-tuzak" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="if-onay"><input type="checkbox" name="onay" required><span>I agree that my details are shared with the district team only to reply to this message.</span></label>
-        <button class="btn btn-primary if-gonder" type="submit">Send message</button>
+        <label class="if-onay"><input type="checkbox" name="onay" required><span>I agree that my details may be shared with Rotaract District 2430 and the relevant club for my application or message.</span></label>
+        <button class="btn btn-primary if-gonder" type="submit">Send my application</button>
         <p class="if-durum" id="iletisimDurum" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -385,10 +414,10 @@
   </div>
 </div>
 
-<script src="../js/data.js?v=20261129a"></script>
-<script src="../js/data-en.js?v=20261129a"></script>
-<script src="../js/harita.js?v=20261129a"></script>
-<script src="../js/etkinlik.js?v=20261129a"></script>
-<script src="../js/app.js?v=20261129a"></script>
+<script src="../js/data.js?v=20261208a"></script>
+<script src="../js/data-en.js?v=20261208a"></script>
+<script src="../js/harita.js?v=20261208a"></script>
+<script src="../js/etkinlik.js?v=20261208a"></script>
+<script src="../js/app.js?v=20261208a"></script>
 </body>
 </html>

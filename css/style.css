@@ -1200,3 +1200,39 @@ html { scroll-padding-top: calc(var(--header-h) + var(--org-h) + 8px); }
 .club-ig:focus-visible { outline: 3px solid var(--cranberry); outline-offset: 2px; }
 #modalBody .btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; vertical-align: -3px; margin-right: 6px; }
 @media (max-width: 760px) { .club-ig { right: 10px; bottom: 10px; width: 38px; height: 38px; } }
+
+/* Katıl formu: başvuru / bölgeye yaz sekmeleri, adımlar, ilgi çipleri */
+.cta-grid:has(.if-sekmeler) { align-items: start; }
+.katil-adim { list-style: none; counter-reset: adim; margin: 24px 0 0; padding: 0; display: grid; gap: 16px; }
+.katil-adim li { counter-increment: adim; display: grid; grid-template-columns: 36px 1fr; column-gap: 14px; }
+.katil-adim li::before {
+  content: counter(adim); grid-row: span 2; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+  background: #fff; color: var(--cranberry); font-weight: 800;
+}
+.katil-adim strong { font-size: 1rem; }
+.katil-adim span { font-size: .9rem; opacity: .85; line-height: 1.45; }
+.if-sekmeler { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--bg-tint); border-radius: 14px; }
+.if-sekme {
+  min-height: 44px; border: 0; border-radius: 11px; background: transparent; font: inherit; font-weight: 700; font-size: .95rem;
+  color: var(--ink-2); cursor: pointer; transition: background .2s, color .2s, box-shadow .2s;
+}
+.if-sekme[aria-selected="true"] { background: #fff; color: var(--cranberry); box-shadow: 0 2px 8px rgba(29, 26, 34, .1); }
+.if-sekme:focus-visible { outline: 3px solid var(--cranberry); outline-offset: 2px; }
+.if-not { margin: 0; font-size: .8rem; color: var(--muted); }
+.if-alan b { color: var(--cranberry); font-weight: 700; }
+.if-panel { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 12px; }
+.if-panel[hidden] { display: none; }
+.if-ilgi { border: 0; margin: 0; padding: 0; min-width: 0; }
+.if-ilgi legend { padding: 0; margin-bottom: 8px; font-size: .85rem; font-weight: 700; color: var(--ink-2); }
+.if-ilgi legend em { font-style: normal; font-weight: 500; color: var(--muted); }
+.if-cipler { display: flex; flex-wrap: wrap; gap: 8px; }
+.if-cip { position: relative; cursor: pointer; }
+.if-cip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.if-cip span {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+  background: #fff; font-size: .88rem; font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s, border-color .2s;
+}
+.if-cip:hover span { border-color: var(--cranberry); }
+.if-cip input:checked + span { background: var(--cranberry); border-color: var(--cranberry); color: #fff; }
+.if-cip input:focus-visible + span { outline: 3px solid var(--cranberry); outline-offset: 2px; }
+@media (max-width: 920px) { .katil-adim { margin-top: 20px; } }

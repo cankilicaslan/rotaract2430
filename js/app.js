@@ -77,7 +77,7 @@
   if ($("#ctaMail")) $("#ctaMail").href = $("#iletisimForm") ? mail : "index.html#katil";
   if ($("#footerMail")) { $("#footerMail").href = mail; $("#footerMail").textContent = SITE.iletisim.eposta; }
 
-  /* ---------- İletişim formu (FormSubmit -> bölge e-postası) ---------- */
+  /* ---------- Katıl formu: "Kulübe başvur" ve "Bölgeye yaz" (Apps Script -> bölge e-postası) ---------- */
   const form = $("#iletisimForm");
   if (form) {
     const durum = $("#iletisimDurum"), dugme = $(".if-gonder", form);
@@ -87,7 +87,27 @@
       sik: L("Bu e-posta adresinden kısa süre önce mesaj gönderildi. Lütfen biraz sonra tekrar deneyin.", "A message was sent from this address a moment ago. Please try again a little later."),
       eposta: L("Geçerli bir e-posta adresi yazın.", "Please enter a valid email address."),
       eksik: L("Lütfen zorunlu alanları doldurun.", "Please fill in the required fields."),
+      tel: L("Geçerli bir telefon numarası yazın.", "Please enter a valid phone number."),
+      dogum: L("Geçerli bir doğum tarihi seçin.", "Please choose a valid date of birth."),
     };
+    const gonderYazi = () => form.dataset.tur === "mesaj" ? L("Mesajı gönder", "Send message") : L("Başvurumu gönder", "Send my application");
+    // Sekmeler: görünmeyen paneldeki alanlar devre dışı, böylece doğrulamaya ve gönderime girmez
+    const sekmeSec = (tur) => {
+      form.dataset.tur = tur;
+      $$(".if-sekme", form).forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tur === tur)));
+      $$(".if-panel", form).forEach((p) => { const acik = p.dataset.panel === tur; p.hidden = !acik; p.disabled = !acik; });
+      dugme.textContent = gonderYazi(); yaz("");
+    };
+    $$(".if-sekme", form).forEach((b) => b.addEventListener("click", () => sekmeSec(b.dataset.tur)));
+    // Şehir listesi: kulübü olan iller + "Başka bir şehir"
+    const ilSec = $("#ifIl");
+    if (ilSec) {
+      [...new Set(KULUPLER.map((k) => k.il))].sort((a, b) => a.localeCompare(b, "tr"))
+        .forEach((il) => ilSec.insertAdjacentHTML("beforeend", `<option value="${esc(il)}">${esc(ilText(il))}</option>`));
+      ilSec.insertAdjacentHTML("beforeend", `<option value="Diğer">${esc(ilSec.dataset.diger)}</option>`);
+    }
+    const dogumAlan = form.elements.dogum;
+    if (dogumAlan) dogumAlan.max = new Date().toISOString().slice(0, 10);
     form.addEventListener("input", (e) => e.target.removeAttribute?.("aria-invalid"));
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -99,10 +119,14 @@
           ilk.focus({ preventScroll: true }); ilk.scrollIntoView({ block: "center", behavior: "smooth" });
         }
         yaz(ilk?.name === "onay" ? L("Göndermek için onay kutusunu işaretleyin.", "Please tick the consent box to send.")
-          : ilk?.name === "email" ? HATA.eposta : HATA.eksik, "hata");
+          : HATA[ilk?.name === "email" ? "eposta" : ilk?.name] || HATA.eksik, "hata");
         return;
       }
-      const v = Object.fromEntries(new FormData(form));
+      const fd = new FormData(form), v = Object.fromEntries(fd), basvuru = form.dataset.tur === "basvuru";
+      const ortak = { tur: form.dataset.tur, ad: v.ad, email: v.email, _honey: v._honey, t: acilis, sayfa: location.href };
+      const veri = basvuru
+        ? { ...ortak, tel: v.tel, dogum: v.dogum, durum: v.durum, okul: v.okul, il: v.il, ilgi: fd.getAll("ilgi"), kaynak: v.kaynak }
+        : { ...ortak, konu: v.konu, sehir: v.sehir, mesaj: v.mesaj };
       const yedek = L(`Mesaj şu an gönderilemedi. Lütfen ${SITE.iletisim.eposta} adresine doğrudan yazın.`, `The message could not be sent right now. Please write directly to ${SITE.iletisim.eposta}.`);
       if (!SITE.iletisim.formUrl) { yaz(yedek, "hata"); return; }
       dugme.disabled = true; dugme.textContent = L("Gönderiliyor…", "Sending…"); yaz("");
@@ -111,18 +135,20 @@
         const res = await fetch(SITE.iletisim.formUrl, {
           method: "POST",
           headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify({ ad: v.ad, email: v.email, konu: v.konu, sehir: v.sehir, mesaj: v.mesaj, _honey: v._honey, t: acilis, sayfa: location.href }),
+          body: JSON.stringify(veri),
         });
         const sonuc = await res.json();
         if (!sonuc.ok) { yaz(HATA[sonuc.hata] || yedek, "hata"); durum.scrollIntoView({ block: "center", behavior: "smooth" }); return; }
         form.reset();
         durum.scrollIntoView({ block: "center", behavior: "smooth" });
-        yaz(L("Teşekkürler! Mesajın bölge ekibine ulaştı. Onay e-postası adresine gönderildi; en kısa sürede dönüş yapılacak.", "Thank you! Your message reached the district team. A confirmation email is on its way; they will reply soon."), "ok");
+        yaz(basvuru
+          ? L("Teşekkürler! Başvurun bölge ekibine ulaştı. Onay e-postası adresine gönderildi; seni en kısa sürede uygun kulübe yönlendireceğiz.", "Thank you! Your application reached the district team. A confirmation email is on its way; we will refer you to a suitable club soon.")
+          : L("Teşekkürler! Mesajın bölge ekibine ulaştı. Onay e-postası adresine gönderildi; en kısa sürede dönüş yapılacak.", "Thank you! Your message reached the district team. A confirmation email is on its way; they will reply soon."), "ok");
       } catch (err) {
         console.warn("Form gönderilemedi:", err);
         yaz(yedek, "hata");
       } finally {
-        dugme.disabled = false; dugme.textContent = L("Mesajı gönder", "Send message");
+        dugme.disabled = false; dugme.textContent = gonderYazi();
       }
     });
   }
