@@ -99,7 +99,8 @@
   "iz": "f37c9f32"
  },
  "samsun": {
-  "guid": "b565f71c-f458-4b8c-bdd1-ee410583ff8f"
+  "guid": "b565f71c-f458-4b8c-bdd1-ee410583ff8f",
+  "iz": "35f4bf5a"
  },
  "samsun-atakum": {
   "guid": "300ce5eb-765d-4d25-9538-c838f842114c",
@@ -193,14 +194,16 @@
   "iz": "b0fbe6ff"
  },
  "eskisehir-yunus-emre": {
-  "guid": "89e1734b-5f8a-4ed6-afec-c219e91192a5"
+  "guid": "89e1734b-5f8a-4ed6-afec-c219e91192a5",
+  "iz": "44a87f81"
  },
  "eskisehir": {
   "guid": "00729e6b-b0b1-44ac-a7b5-eed0751e8c64",
   "iz": "eec6ea6b"
  },
  "eskisehir-gordion": {
-  "guid": "6ffde131-8908-4370-8d80-63aaf0b0a20e"
+  "guid": "6ffde131-8908-4370-8d80-63aaf0b0a20e",
+  "iz": "0e2a9081"
  },
  "eskisehir-anadolu": {
   "guid": "f8481987-0547-41c4-9d36-8139527cd59d",
