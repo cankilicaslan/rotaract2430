@@ -1,14 +1,6 @@
 {
-  "guncelleme": "2026-12-14T09:15:20.498Z",
+  "guncelleme": "2026-12-15T11:45:57.648Z",
   "etkinlikler": [
-    {
-      "id": "0uukqu8pv4vb14u247kirj426u@google.com",
-      "baslik": "Ankara Çankaya Rotaract Kulübü-Bowling Etkinliği",
-      "baslangic": "2026-12-13",
-      "bitis": "2026-12-13",
-      "tumGun": true,
-      "yer": ""
-    },
     {
       "id": "43i3u14tq2bmo773nlpqni3uv7@google.com",
       "baslik": "Ankara Kavaklıdere Rotaract Kulübü-40.Yıl Kutlaması",
@@ -42,10 +34,10 @@
       "yer": ""
     },
     {
-      "id": "7bb37bbm5vhbhtpcus379iahi8@google.com",
+      "id": "078k6ac9na3udki8o1hv0sqqdo@google.com",
       "baslik": "Ankara Tandoğan Rotaract Kulübü-TandoMama",
       "baslangic": "2026-12-19",
-      "bitis": "2026-12-20",
+      "bitis": "2026-12-19",
       "tumGun": true,
       "yer": ""
     },
@@ -60,6 +52,14 @@
     {
       "id": "154smnarm05btkf2n3cm8p0m17@google.com",
       "baslik": "4.Grup Kulüpleri BRT Ziyareti",
+      "baslangic": "2026-12-26",
+      "bitis": "2026-12-26",
+      "tumGun": true,
+      "yer": ""
+    },
+    {
+      "id": "0kopkev9crgg515jv29l0p9g6e@google.com",
+      "baslik": "Ankara Tandoğan Rotaract Kulübü-Dr.Cengiz Çevik (Konuşmacı Konuk) ''Pythagoras ve/veya Epikuros Örnekliğinde Dostluk ve Dayanışmanın Felsefesi''",
       "baslangic": "2026-12-26",
       "bitis": "2026-12-26",
       "tumGun": true,
