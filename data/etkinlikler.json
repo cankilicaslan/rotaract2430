@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-28T00:24:50.046Z",
+  "guncelleme": "2026-12-29T21:39:18.440Z",
   "etkinlikler": [
     {
       "id": "0snt103mr8i0r795ajnsh6oicv@google.com",
@@ -31,6 +31,14 @@
       "baslangic": "2027-01-30",
       "bitis": "2027-01-30",
       "tumGun": true,
+      "yer": ""
+    },
+    {
+      "id": "tgk0ircoc5f7i25dsl0e5gp0pc@google.com",
+      "baslik": "Kayseri RAC BRT Ziyareti",
+      "baslangic": "2027-02-06T22:00:00Z",
+      "bitis": "2027-02-06T23:00:00Z",
+      "tumGun": false,
       "yer": ""
     },
     {
